@@ -9,12 +9,10 @@ public class EnemyChanger : MonoBehaviour
     public TMP_InputField nameInput;
     public TMP_InputField healthInput;
     public TMP_InputField levelInput;
-
-    public Button btnHealthFilter;
-    public Button btnLevelFilter;
-    public Button btnReset;
-    public Button btnBoss;
-
+    public Button buttonHealth;
+    public Button buttonLevel;
+    public Button buttonReset;
+    public Button buttonBoss;
     private Enemy[] enemies;
 
     void Start()
@@ -28,10 +26,10 @@ public class EnemyChanger : MonoBehaviour
             enemies[i].Init("Enemy" + i, Random.Range(10, 100), Random.Range(1, 5));
         }
 
-        btnHealthFilter.onClick.AddListener(FilterByHealth);
-        btnLevelFilter.onClick.AddListener(FilterByLevel);
-        btnReset.onClick.AddListener(ResetAll);
-        btnBoss.onClick.AddListener(MakeBoss);
+        buttonHealth.onClick.AddListener(FilterByHealth);
+        buttonLevel.onClick.AddListener(FilterByLevel);
+        buttonReset.onClick.AddListener(ResetAll);
+        buttonBoss.onClick.AddListener(MakeBoss);
     }
 
     public void FilterByHealth()
